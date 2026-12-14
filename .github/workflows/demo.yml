@@ -22,7 +22,7 @@ jobs:
       - run: pnpm build
       - name: Put invoicelint on PATH
         run: npm install --global .
-      - uses: charmbracelet/vhs-action@v2
+      - uses: charmbracelet/vhs-action@v3
         with:
           path: docs/demo.tape
       - uses: actions/upload-artifact@v7
